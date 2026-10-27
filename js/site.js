@@ -58,7 +58,7 @@
 
   /* ---------- navigation ---------- */
   var nav = doc.querySelector('.site-nav');
-  if (nav) {
+  if (nav && !nav.hasAttribute('data-mtw-header')) {
     var toggle = nav.querySelector('.nav-toggle');
     if (toggle) {
       toggle.addEventListener('click', function () {

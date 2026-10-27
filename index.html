@@ -35,34 +35,27 @@
   "url": "https://www.makingthings.work/second-brains.html"
 }
 </script>
+<link rel="stylesheet" href="css/mtw-header.css">
+<script src="js/mtw-header.js" defer></script>
+<script src="js/mtw-tactile.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <a class="brand" href="index.html" aria-label="Making Things Work, home">
-    <svg viewBox="0 0 115 151" aria-hidden="true" focusable="false"><path d="M 5.0,138.5 L 48.5,17.0 L 50.5,18.0 L 58.0,39.5 L 67.0,16.5 L 111.5,135.0 L 58.0,101.5 L 5.0,138.5 Z M 15.5,126.0 L 58.0,96.5 L 102.5,124.0 L 67.0,28.5 L 58.0,52.5 L 48.5,29.0 L 16.5,117.0 L 13.5,126.0 L 15.5,126.0 Z M 79.0,75.5 L 72.0,74.5 L 67.0,63.5 L 63.0,73.5 L 54.0,73.5 L 49.0,63.5 L 44.0,74.5 L 36.5,75.0 L 49.0,41.5 L 58.0,64.5 L 67.5,42.0 L 79.0,75.5 Z M 23.0,115.5 L 34.5,81.0 L 43.0,77.5 L 38.0,96.5 L 58.0,82.5 L 79.0,95.5 L 73.5,79.0 L 81.0,79.5 L 94.5,113.0 L 92.0,113.5 L 58.0,91.5 L 23.0,115.5 Z" fill="currentColor" fill-rule="evenodd"/><path d="M 79.0,75.5 L 72.0,74.5 L 67.0,63.5 L 63.0,73.5 L 54.0,73.5 L 49.0,63.5 L 44.0,74.5 L 36.5,75.0 L 49.0,41.5 L 58.0,64.5 L 67.5,42.0 L 79.0,75.5 Z" fill="#1A9BA1" fill-rule="evenodd"/></svg>
-    <span>MAKING <span class="w-things">THINGS</span> <span class="w-work">WORK</span></span>
-  </a>
-  <nav class="rail" aria-label="Sections of this page"></nav>
-  <nav class="site-nav" aria-label="Site">
+<header class="site-header mtw-header" id="mtw-site-header">
+  <a class="brand" href="https://www.makingthings.work/" aria-label="Making Things Work, home"><svg class="brand-mark" viewBox="0 0 115 151" width="23" height="30" aria-hidden="true" focusable="false">
+  <path d="M 5.0,138.5 L 48.5,17.0 L 50.5,18.0 L 58.0,39.5 L 67.0,16.5 L 111.5,135.0 L 58.0,101.5 L 5.0,138.5 Z M 15.5,126.0 L 58.0,96.5 L 102.5,124.0 L 67.0,28.5 L 58.0,52.5 L 48.5,29.0 L 16.5,117.0 L 13.5,126.0 L 15.5,126.0 Z M 23.0,115.5 L 34.5,81.0 L 43.0,77.5 L 38.0,96.5 L 58.0,82.5 L 79.0,95.5 L 73.5,79.0 L 81.0,79.5 L 94.5,113.0 L 92.0,113.5 L 58.0,91.5 L 23.0,115.5 Z" fill="currentColor" fill-rule="evenodd" />
+  <path d="M 79.0,75.5 L 72.0,74.5 L 67.0,63.5 L 63.0,73.5 L 54.0,73.5 L 49.0,63.5 L 44.0,74.5 L 36.5,75.0 L 49.0,41.5 L 58.0,64.5 L 67.5,42.0 L 79.0,75.5 Z" fill="var(--teal)" />
+</svg><span>MAKING THINGS <em>WORK</em></span></a>
+  <nav class="site-nav" aria-label="Site" data-open="false" data-mtw-header>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
-    <ul id="site-menu">
-      <li class="menu" data-open="false">
-        <button type="button" aria-expanded="false" aria-controls="services-menu">Practice areas <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-        <ul class="menu-panel" id="services-menu">
-          <li><a href="https://www.makingthings.work/agentic-systems/agentic-team-modernization/">Agentic Team Modernization</a></li>
-          <li><a href="https://www.makingthings.work/traditional-systems/information-governance-ai-readiness/">Information Governance</a></li>
-          <li><a href="https://www.makingthings.work/agentic-systems/second-brain/" aria-current="page">Second Brains</a></li>
-          <li><a href="https://www.makingthings.work/data-migrations/">Move Data</a></li>
-          <li><a href="https://www.makingthings.work/agentic-systems/agentic-cost-planning/">Agentic Cost Planning</a></li>
-          <li><a href="https://www.makingthings.work/traditional-systems/roadmaps-cloud-planning/">Roadmaps</a></li>
-        </ul>
-      </li>
-      <li><a href="https://www.makingthings.work/about-matt/">How I work</a></li>
-      <li><a href="https://www.makingthings.work/journal/">Journal</a></li>
-      <li><a class="nav-contact" href="https://www.makingthings.work/contact/">Contact</a></li>
-    </ul>
+    <ul id="site-menu"><li class="menu" data-open="false"><a href="https://www.makingthings.work/#solutions">Services</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="services-menu" aria-label="Show services"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button><div class="menu-panel mega" id="services-menu"><section class="mega-col" data-open="false" aria-labelledby="mega-agentic-systems"><div class="mega-col__head"><a class="mega-col__title" id="mega-agentic-systems" href="https://www.makingthings.work/agentic-systems/">Agentic <span class="accent">Systems</span></a><button class="mega-col__toggle" type="button" aria-expanded="false" aria-controls="mega-agentic-systems-links" aria-label="Show Agentic Systems services"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button></div><ul class="mega-col__links" id="mega-agentic-systems-links"><li><a href="https://www.makingthings.work/agentic-systems/second-brain/">Second Brain</a></li><li><a href="https://www.makingthings.work/agentic-systems/agentic-team-modernization/">Agentic Team Modernization</a></li><li><a href="https://www.makingthings.work/agentic-systems/agentic-cost-planning/">Agentic Cost Planning</a></li><li><a href="https://www.makingthings.work/agentic-systems/agentic-devops-scaling/">Agentic DevOps &amp; Scaling</a></li><li><a href="https://www.makingthings.work/agentic-systems/agent-ready-websites/">Agent-Ready Websites</a></li></ul></section><section class="mega-col" data-open="false" aria-labelledby="mega-traditional-systems"><div class="mega-col__head"><a class="mega-col__title" id="mega-traditional-systems" href="https://www.makingthings.work/traditional-systems/">Traditional <span class="accent">Systems</span></a><button class="mega-col__toggle" type="button" aria-expanded="false" aria-controls="mega-traditional-systems-links" aria-label="Show Traditional Systems services"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button></div><ul class="mega-col__links" id="mega-traditional-systems-links"><li><a href="https://www.makingthings.work/traditional-systems/roles-access-control/">Roles &amp; Access Control</a></li><li><a href="https://www.makingthings.work/traditional-systems/roadmaps-cloud-planning/">Roadmaps &amp; Cloud Planning</a></li><li><a href="https://www.makingthings.work/traditional-systems/information-governance-ai-readiness/">Information Governance &amp; AI Readiness</a></li><li><a href="https://www.makingthings.work/traditional-systems/intranet-collaboration/">Intranet &amp; Collaboration</a></li><li><a href="https://www.makingthings.work/traditional-systems/power-platform-logic-apps/">Power Platform &amp; Logic Apps</a></li><li><a href="https://www.makingthings.work/traditional-systems/custom-software-development/">Custom Software Development</a></li></ul></section><section class="mega-col" data-open="false" aria-labelledby="mega-data-migrations"><div class="mega-col__head"><a class="mega-col__title" id="mega-data-migrations" href="https://www.makingthings.work/data-migrations/">Data &amp; <span class="accent">Migrations</span></a><button class="mega-col__toggle" type="button" aria-expanded="false" aria-controls="mega-data-migrations-links" aria-label="Show Data &amp; Migrations services"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button></div><ul class="mega-col__links" id="mega-data-migrations-links"><li><a href="https://www.makingthings.work/data-migrations/migration-planning/">Migration Planning</a></li><li><a href="https://www.makingthings.work/data-migrations/m365-migrations/">M365 Migrations</a></li><li><a href="https://www.makingthings.work/data-migrations/azure-migrations/">Azure Migrations</a></li></ul></section></div></li>
+    <li class="menu experiments-menu" data-open="false"><a href="https://www.makingthings.work/experiments/">Experiments</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="experiments-menu" aria-label="Show experiments"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button><ul class="menu-panel" id="experiments-menu"><li><a href="https://comics.makingthings.work/">Comics</a></li><li><a href="https://8bit.makingthings.work/">8 Bit Music Video</a></li><li><a href="https://ai2026orbit.makingthings.work/">AI Orbit Model</a></li><li><a href="https://secondbrain3d.makingthings.work/">Second Brain 3d</a></li><li><a href="https://github.com/MakingThingsWorkToronto/visual-brainstorm">Visual Brainstorm Studio</a></li></ul></li>
+    <li><a href="https://www.makingthings.work/about-matt/">About Matt</a></li><li><a href="https://www.makingthings.work/journal/">Journal</a></li><li class="sound-item"><button class="sound-toggle" type="button" aria-pressed="false" aria-label="Sound" title="Sound" data-sound-toggle data-tactile="none" hidden><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+    <path d="M3 7.5h3l4-3.5v12l-4-3.5H3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+    <path class="sound-toggle__waves" d="M13 7.2a4 4 0 0 1 0 5.6M15.3 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+    <path class="sound-toggle__off" d="M13.2 7.6l4.8 4.8M18 7.6l-4.8 4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+  </svg></button></li><li><a class="nav-contact" href="https://www.makingthings.work/contact/">Let's talk</a></li></ul>
   </nav>
 </header>
 
