@@ -14,13 +14,13 @@ npm run build
 npm run dev
 ```
 
-Open http://127.0.0.1:8793/. Start an agent with `claude` or `codex` from this root and ask it to reproduce the README. Optional Blender authoring requires Blender; optional paid media work requires your own environment keys and explicit approval.
+Open http://127.0.0.1:9100/. Start an agent with `claude` or `codex` from this root and ask it to reproduce the README. Optional Blender authoring requires Blender; optional paid media work requires your own environment keys and explicit approval.
 
 ## Authoring
 
 Use the repo-local paired .claude/skills and .codex/skills; begin with `blender-web-assets`. Preserve supplied stories, source models, original media, prior versions and third-party licences. Never infer human approval from a generated file or test. Keep credentials and workstation state out of Git.
 
-The browser source is index.html and the asset folders. npm run studio opens the local asset review surface; the Blender generator or retained source geometry is documented in README.md.
+The browser source is index.html and the asset folders. npm run dev, npm run all and npm run studio start the player on 9100 and a static asset preview on 9101; VS Code Run and Debug uses the same launcher. Author by editing source files or using Blender; the Blender generator or retained source geometry is documented in README.md.
 
 ## Verify and publish
 

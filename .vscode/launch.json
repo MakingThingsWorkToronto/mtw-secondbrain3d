@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Second Brain + asset preview (9100 / 9101)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/start-workspace.mjs",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "killBehavior": "polite",
+      "serverReadyAction": {
+        "pattern": "Workspace ready: (https?://\\S+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}

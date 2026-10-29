@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/serve.mjs 8793",
-    "studio": "node scripts/serve.mjs 8794",
+    "dev": "node scripts/start-workspace.mjs",
+    "studio": "node scripts/start-workspace.mjs",
     "build": "node scripts/build.mjs",
-    "test": "node --test tests/assets.test.mjs"
+    "test": "node --test tests/assets.test.mjs",
+    "all": "node scripts/start-workspace.mjs"
   }
 }

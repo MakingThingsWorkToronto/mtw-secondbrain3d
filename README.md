@@ -12,7 +12,7 @@ npm run dev
 npm run build
 ```
 
-The player runs on http://127.0.0.1:8793/. Vercel serves the static `dist/` folder. Run `npm run studio` for local asset inspection on port 8794.
+The player runs on http://127.0.0.1:9100/. `npm run dev`, `npm run all`, `npm run studio` and the VS Code Run and Debug play button start both the player and an asset preview on port 9101. The asset preview serves the same static files; author by editing the sources or using Blender. Both ports are fixed. A foreign busy port stops startup, and Ctrl+C stops only this launcher's servers. Vercel serves the static `dist/` folder.
 
 The original HTML, scripts, models and bundled licences are included. The Blender generator is in `blender/brain_build.py`; install Blender separately to regenerate geometry.
 
